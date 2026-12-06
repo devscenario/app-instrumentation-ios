@@ -19,13 +19,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "DevScenarioAppInstrumentation",
-            url: "https://github.com/devscenario/app-instrumentation-ios/releases/download/1.2.2/DevScenarioAppInstrumentation.xcframework.zip",
-            checksum: "1dd5c838c45f1fc9b2419c0c9a7f5b02d209400631352b2aded682f7ace981f4"
+            url: "https://github.com/devscenario/app-instrumentation-ios/releases/download/1.2.3/DevScenarioAppInstrumentation.xcframework.zip",
+            checksum: "8deeab4a6112ec99a4be7bb0a5355737562dc180c69d238971099310e8359ea8"
         ),
         .binaryTarget(
             name: "DevScenarioAppInstrumentationAutoStart",
-            url: "https://github.com/devscenario/app-instrumentation-ios/releases/download/1.2.2/DevScenarioAppInstrumentationAutoStart.xcframework.zip",
-            checksum: "e223e1c78c4f925bf75030eb97a273b4cc54226feedd755dc711411a46ed911e"
+            url: "https://github.com/devscenario/app-instrumentation-ios/releases/download/1.2.3/DevScenarioAppInstrumentationAutoStart.xcframework.zip",
+            checksum: "e42b367f70bda35e8e0e9d3a31b41109fcaaac927c56b64ccec651c3c58e9522"
         )
     ]
 )
